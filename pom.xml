@@ -189,7 +189,7 @@
 					<dependency>
 						<groupId>org.codehaus.mojo</groupId>
 						<artifactId>extra-enforcer-rules</artifactId>
-						<version>1.13.0</version>
+						<version>1.14.0</version>
 					</dependency>
 				</dependencies>
 			</plugin>
@@ -211,7 +211,7 @@
 		<dependency>
 			<groupId>org.wiremock</groupId>
 			<artifactId>wiremock</artifactId>
-			<version>3.13.2</version>
+			<version>3.13.3</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
